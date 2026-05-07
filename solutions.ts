@@ -69,8 +69,6 @@ const toggleReadStatus = (book: Book): ReadBook => {
   return bookRead;
 };
 
-// console.log(toggleReadStatus({ title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 }));
-
 
 // Problem 6
 class Person {
@@ -98,6 +96,7 @@ class Student extends Person {
 
 
 
+// Problem 7
 const getIntersection = (arr1: number[], arr2: number[]): number[] => {
   const intersectingNumbers: number[] = [];
   let i = 0;
